@@ -1,0 +1,52 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXA - Criar conta</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}?v=3" />
+</head>
+<body>
+  <a href="#" class="back-btn" id="backButton">
+    <img src="{% static 'img/backbutton.png.png' %}" alt="Voltar" />
+  </a>
+
+  <div class="container">
+    <div class="form-box">
+      <h2>Criar conta</h2>
+      <p class="small-text">Já possui cadastro? <a href="{% url 'login' %}" class="link">Login</a></p>
+
+      <form method="post">
+        {% csrf_token %}
+        <input type="text" name="full_name" placeholder="Nome completo" required />
+        <input type="email" name="email" placeholder="E-mail" required />
+        <input type="password" name="password" placeholder="Senha" required />
+        <button type="submit" class="btn">Criar conta</button>
+      </form>
+
+      <div class="divider"><span>Ou</span></div>
+
+      <div class="social-icons">
+        <a href="#" class="insta-icon">
+          <img src="{% static 'img/instagram.png' %}" alt="Instagram" />
+        </a>
+
+        <a href="#" class="google-icon">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Google" />
+        </a>
+      </div>
+    </div>
+  </div>
+
+<script>
+  const backBtn = document.getElementById('backButton');
+  if (backBtn) {
+    backBtn.addEventListener('click', function(event) {
+      event.preventDefault();
+      window.history.back();
+    });
+  }
+</script>
+</body>
+</html>

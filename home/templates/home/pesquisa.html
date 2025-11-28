@@ -1,0 +1,83 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pesquisar</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="{% static 'css/pesquisa.css' %}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+   
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+</head>
+<body>
+
+<div class="phone-screen">
+<div class="main-content">
+
+<header class="search-header">
+
+<a href="{% url 'mensagens' %}" class="back-icon">
+<i class="ph ph-arrow-left"></i>
+</a>
+
+<div class="search-input-box">
+<input type="text" placeholder="Pesquisar...">
+<i class="ph ph-magnifying-glass"></i>
+</div>
+
+</header>
+
+<div class="chat-list">
+
+<h4 class="section-title">Recentes</h4>
+
+<div class="recent-item">
+<img src="{% static 'home/imagens/img-anime.jpg' %}" class="avatar">
+<p>Mangás_Manhwa</p>
+<i class="ph ph-x close-icon"></i>
+</div>
+
+<div class="recent-item">
+<img src="{% static 'home/imagens/img-blz.jpg' %}" class="avatar">
+<p>Skin_core</p>
+<i class="ph ph-x close-icon"></i>
+</div>
+
+<div class="recent-item">
+<img src="{% static 'home/imagens/img-ana.jpg' %}" class="avatar">
+<p>MotoWeek</p>
+<i class="ph ph-x close-icon"></i>
+</div>
+
+<div class="recent-item">
+<img src="{% static 'home/imagens/img-gatos.jpg' %}" class="avatar">
+<p>Fitness</p>
+<i class="ph ph-x close-icon"></i>
+</div>
+
+<div class="recent-item">
+<img src="{% static 'home/imagens/img-cata.jpg' %}" class="avatar">
+<p>Por_do_sol</p>
+<i class="ph ph-x close-icon"></i>
+</div>
+
+</div>
+</div>
+
+<nav class="bottom-nav">
+<div class="nav-item"><i class="fa-solid fa-file-invoice"></i></div>
+<div class="nav-item"><i class="fa-regular fa-comment-dots"></i></div>
+<div class="nav-item"><i class="fa-regular fa-bell"></i></div>
+<div class="nav-item"><i class="fa-regular fa-user"></i></div>
+</nav>
+
+</div>
+
+</body>
+</html>

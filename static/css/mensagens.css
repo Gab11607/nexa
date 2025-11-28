@@ -1,0 +1,448 @@
+/* ========================================= */
+
+/* 1. CONFIGURAÇÕES GERAIS (BASE) */
+
+/* ========================================= */
+:root {
+    --nav-bg: rgba(230, 181, 201, 0.95);
+}
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+body {
+
+    background-color: #000000;
+
+    height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    overflow: hidden; 
+
+}
+
+/* MOLDURA DO CELULAR */
+
+.phone-screen {
+
+    width: 375px;
+
+    height: 750px;
+
+    /* O VINHO/ROXO DA FOTO */
+
+    background: linear-gradient(180deg, #ad3f87 0%, #d144a0 100%);
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+/* ========================================= */
+
+/* 2. CONTEÚDO PRINCIPAL (Topo + Lista) */
+
+/* ========================================= */
+
+.main-content {
+
+    flex: 1; 
+
+    display: flex;
+
+    flex-direction: column;
+
+    overflow: hidden; 
+
+}
+
+/* ========================================= */
+
+/* 3. TOPO (HEADERS) - CHAT E NOTIFICAÇÃO */
+
+/* ========================================= */
+
+/* Estilo Geral dos Cabeçalhos */
+
+.notif-header, .app-header, .search-header {
+
+    background: rgba(255, 255, 255, 0.3); /* Vidro Claro */
+
+    backdrop-filter: blur(10px);
+
+    padding: 20px;
+
+    color: white;
+
+    z-index: 10;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+}
+
+/* --- ESPECÍFICO DO CHAT (.app-header) --- */
+
+.header-top {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+
+}
+
+.my-avatar {
+
+    width: 45px;
+
+    height: 45px;
+
+    border-radius: 50%;
+
+    border: 2px solid rgba(255,255,255,0.3);
+
+    object-fit: cover;
+
+}
+
+.header-top h3 {
+
+    flex: 1;
+
+    margin-left: 15px;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+}
+
+.icon-search {
+
+    font-size: 24px;
+
+    cursor: pointer;
+
+}
+
+/* Abas (Mensagens / Pedidos) */
+
+.tabs {
+
+    display: flex;
+
+    gap: 20px;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+}
+
+.tab {
+
+    opacity: 0.6;
+
+    cursor: pointer;
+
+    padding-bottom: 5px;
+
+}
+
+.tab.active {
+
+    opacity: 1;
+
+    border-bottom: 2px solid white;
+
+}
+
+/* --- ESPECÍFICO DA NOTIFICAÇÃO --- */
+
+.notif-title {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    padding-top: 5px;
+
+}
+
+.notif-title h3 { font-size: 16px; letter-spacing: 1px; font-weight: 600; text-transform: uppercase; }
+
+.icon-diamond { font-size: 20px; color: #e0aaff; }
+
+/* --- ESPECÍFICO DA PESQUISA --- */
+
+.search-header { display: flex; align-items: center; gap: 15px; }
+
+.back-icon { color: white; font-size: 24px; text-decoration: none; display: flex; }
+
+.search-input-box { flex: 1; position: relative; }
+
+.search-input-box input {
+
+    width: 100%; padding: 10px 40px 10px 15px; border-radius: 20px;
+
+    border: 1px solid rgba(255,255,255,0.3); background: rgba(255,255,255,0.2);
+
+    color: white; outline: none;
+
+}
+
+.search-input-box input::placeholder { color: rgba(255,255,255,0.7); }
+
+.search-input-box i { position: absolute; right: 15px; top: 50%; transform: translateY(-50%); color: white; }
+
+/* ========================================= */
+
+/* 4. LISTAS (CHAT, NOTIF, RECENTES) */
+
+/* ========================================= */
+
+.chat-list {
+
+    flex: 1;
+
+    overflow-y: auto;
+
+    padding: 10px;
+
+    scrollbar-width: none; 
+
+}
+
+.chat-list::-webkit-scrollbar { display: none; }
+
+/* Título de seção (ex: Recentes) */
+
+.section-title {
+
+    color: rgba(255,255,255,0.7); margin: 15px; font-size: 14px; font-weight: 600;
+
+}
+
+/* O Item da Lista (Serve para Chat e Notificação) */
+
+.chat-item, .notif-item, .recent-item {
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 15px;
+
+    margin-bottom: 5px;
+
+    color: white;
+
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+
+    cursor: pointer;
+
+}
+
+.avatar {
+
+    width: 50px; height: 50px;
+
+    border-radius: 50%; object-fit: cover;
+
+    margin-right: 15px; border: 1px solid rgba(255,255,255,0.3);
+
+}
+
+.info h4 { font-size: 15px; font-weight: 600; margin-bottom: 3px; }
+
+.info p { font-size: 13px; opacity: 0.8; margin: 0; }
+
+/* Ícones de Foto/Video dentro da mensagem */
+
+.midia { display: flex; align-items: center; gap: 5px; font-weight: 600; }
+
+/* Ícone de fechar da pesquisa */
+
+.close-icon { color: rgba(255,255,255,0.6); font-size: 18px; margin-left: auto; }
+
+/* ========================================= */
+
+/* 5. MENU DE BAIXO (FOOTER) */
+
+/* ========================================= */
+
+.bottom-menu {
+
+    height: 70px;
+
+    background: rgba(255, 255, 255, 0.3); /* CLARO */
+
+    backdrop-filter: blur(10px);
+
+    border-top: 1px solid rgba(255,255,255,0.2);
+
+    display: flex;
+
+    justify-content: space-around;
+
+    align-items: center;
+
+    color: rgba(255,255,255,0.6); /* Ícone inativo */
+
+    font-size: 24px;
+
+}
+
+.bottom-menu i:hover, .bottom-menu i.active {
+
+    color: white; /* Ícone ativo */
+
+    background: rgba(255,255,255,0.2);
+
+    padding: 10px; border-radius: 12px; cursor: pointer;
+
+}
+
+
+/* ============================================================ */
+
+/* 🖥️  VERSÃO PC TELA CHEIA (FINAL) 🖥️ */
+
+/* ============================================================ */
+
+@media (min-width: 1000px) {
+
+    body { background: #0d0d0d; }
+
+    .phone-screen {
+
+        width: 100vw; 
+
+        height: 100vh;
+
+        max-width: none;
+
+        border-radius: 0;
+
+        flex-direction: column;
+
+        /* Fundo um pouco mais escuro no PC */
+
+        background: #830b47;
+
+    }
+
+    /* Menu em baixo no PC */
+
+
+    /* Headers no PC */
+
+    .notif-header, .app-header, .search-header {
+
+        padding: 30px 40px;
+
+        background: transparent; /* Tira o fundo de vidro no topo do PC */
+
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+
+    }
+
+    .notif-title { justify-content: flex-start; }
+
+    .notif-title h3 { font-size: 24px; }
+
+    /* Lista no PC */
+
+    .chat-list {
+
+        padding: 20px 0;
+
+        width: 100%;
+
+        max-width: 800px;
+
+        margin: 0 auto;
+
+    }
+
+    .chat-item, .notif-item, .recent-item {
+
+        padding: 20px;
+
+        border-radius: 10px;
+
+        margin-bottom: 10px;
+
+        background: rgba(255,255,255,0.02);
+
+        border: 1px solid rgba(255,255,255,0.05);
+
+    }
+
+    .chat-item:hover, .notif-item:hover, .recent-item:hover {
+
+        background: rgba(255,255,255,0.1);
+
+        transform: scale(1.01);
+
+        transition: all 0.3s;
+
+    }
+
+}
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background: var(--nav-bg);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 3000;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.nav-item {
+    color: #5f2a42;
+    font-size: 24px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.nav-item:hover { transform: scale(1.1); }
+
+ 

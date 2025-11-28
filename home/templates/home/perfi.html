@@ -1,0 +1,225 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu Perfil - NEXA</title>
+
+    
+    
+    <!-- Link para o CSS separado -->
+    <link rel="stylesheet" href="{% static 'css/perfi.css' %}" />
+    
+    <!-- Fontes e Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- OVERLAY (Fundo escuro ao abrir menu no mobile) -->
+    <div id="overlay" class="overlay"></div>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar" id="sidebar">
+             <h3 class="sidebar-title">Suas Configurações</h3>
+
+                <ul class="sidebar-menu">
+                    <li><i class="fa-solid fa-user-gear"></i> Central de Contas</li>
+                    <li><i class="fa-solid fa-bookmark"></i> Salvos</li>
+                    <li><i class="fa-solid fa-box-archive"></i> Itens Arquivados</li>
+                    <li><i class="fa-solid fa-list-check"></i> Sua atividade</li>
+                    <li><i class="fa-solid fa-ban"></i> Bloqueados</li>
+                    <li><i class="fa-solid fa-shield-halved"></i> Privacidade da Conta</li>
+                    <li><i class="fa-solid fa-universal-access"></i> Acessibilidade</li>
+                    <li><i class="fa-solid fa-mobile-screen-button"></i> Permissões do dispositivo</li>
+                    <li><i class="fa-solid fa-circle-question"></i> Ajuda</li>
+                    <li><i class="fa-solid fa-language"></i> Idioma e Traduções</li>
+                    <li><i class="fa-solid fa-droplet"></i> Design</li>
+                </ul>
+
+                <div class="sidebar-footer">
+                     <p><i class="fa-solid fa-right-from-bracket"></i> Sair</p>
+                     <p><i class="fa-solid fa-repeat"></i> Mudar de Conta</p>
+                </div>
+</div>
+
+
+    <!-- HEADER FIXO -->
+    <header class="header">
+        <div class="menu-icon" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+        
+        <!-- COLUNA 1: CARD DE PERFIL -->
+        <section class="profile-section">
+            <div class="profile-card">
+                <div class="banner">
+                    <img src="{% static 'img/vila.jpg' %}" alt="Banner" />
+                </div>
+
+                <div class="profile-info">
+                    <div class="profile-photo-container">
+                        <img src="{% static 'img/gabriela.jpg' %}" class="profile-photo" alt="Foto de perfil" />
+                        <span class="profile-name">Gabriela_Sena</span>
+                    </div>
+
+                    <div class="stats">
+                        <div class="stat"><span>3</span> Publicações</div>
+                        <div class="stat"><span>202</span> Seguidores</div>
+                        <div class="stat"><span>205</span> Seguindo</div>
+                    </div>
+
+                    <p class="bio">
+                        Apenas sendo eu mesma!<br />
+                        Leitora, fã de romance e apaixonada por criação ❤<br/>
+                        Incendeie seu coração 🔥
+                    </p>
+
+                    <button class="edit-btn">Editar perfil</button>
+
+                    <!-- Avatares de seguidores -->
+                    <div class="followers-avatars">
+                        <img src="{% static 'img/gabriela.jpg' %}" />
+                        <img src="{% static 'img/tio da minha inimiga.jpg' %}" />
+                        <img src="{% static 'img/Ranma.jpg' %}" />
+                        <img src="{% static 'img/motoweek.jpg' %}" />
+                        <img src="{% static 'img/pai.jpg' %}" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COLUNA 2: POSTS -->
+        <section class="posts-section">
+            <div class="posts-grid">
+                <!-- Post 1 -->
+                <div class="mini-card">
+                    <div class="mini-top">
+                    <img src="{% static 'img/gabriela.jpg' %}" class="mini-avatar"/>
+                    <span class="mini-name">Gaby | Gabriela_Sena</span>
+                    </div>
+
+                     <p class="mini-text">
+                            Se estiver se sentido desmotivado... INCENDEIE O SEU CORAÇÃO!!!
+                     </p>
+                        <div class="post-actions">
+                        <div class="action-item"><span class="icon"><i class="fa-regular fa-heart"></i></span> 20</div>
+                        <div class="action-item"><span class="icon"><i class="fa-regular fa-comment"></i></span> 15</div>
+                        <div class="action-item"><span class="icon"><i class="fa-solid fa-share-alt"></i></span></div>
+                        <div class="action-item"><span class="icon"><i class="fa-regular fa-bookmark"></i></span></div>
+                    </div>
+
+                        <div class="mini-comment">
+                            <img  src="{% static 'img/demon.jpg' %}">
+                            <div>
+                            <b>Animate</b>
+                            <div style="font-size: 0.8em; opacity: 0.8;">Realmente, aquilo que tanto procuramos está dentro de nós </div>
+                            </div>
+                            </div>
+                        </div>
+
+               
+                
+
+                <!-- Post 2 -->
+                <div class="post-card">
+                    <div class="post-header">
+                        <div class="user-avatar">
+                            <img src="{% static 'img/gabriela.jpg' %}" alt="Avatar Mangá">
+                        </div>
+                        <span class="username">Gaby | Gabriela_Sena</span>
+                    </div>
+
+                    <p class="post-description">
+                        Estou pensando em abrir uma uma comunidade para recomendar manhwas que eu já li, o que acham ??                    </p>
+
+                    
+                    <div class="post-actions">
+                        <div class="action-item"><span class="icon"><i class="fa-regular fa-heart"></i></span> 80</div>
+                        <div class="action-item"><span class="icon"><i class="fa-regular fa-comment-dots"></i></span> 50</div>
+                        <div class="action-item"><span class="icon"><i class="fa-solid fa-share-alt"></i></span></div>
+                        <div class="action-item"><span class="icon"><i class="fa-regular fa-bookmark"></i></span></div>
+                    </div>
+                </div>
+
+                
+
+                
+                
+
+
+                
+ <!-- Post 4 -->
+                <div class="post-card">
+                    <div class="post-header">
+                        <div class="user-avatar">
+                            <img src="{% static 'img/gabriela.jpg' %}" alt="Avatar Mangá">
+                        </div>
+                        <span class="username">Gaby | Gabriela_Sena</span>
+                    </div>
+
+                    <p class="post-description">
+                        Atualmente eu estou viciada nessa obra, srio, só de lembrar os acontecimentos e o final, da vontade de chorar!!                    </p>
+
+                    <div class="post-image-container">
+                        <img src="{% static 'img/demon.jpg' %}" alt="Capa Frieren" class="post-image">
+                    </div>
+
+                    <div class="post-actions">
+                        <div class="action-item"><span class="icon"><i class="fa-regular fa-heart"></i></span> 80</div>
+                        <div class="action-item"><span class="icon"><i class="fa-regular fa-comment-dots"></i></span> 50</div>
+                        <div class="action-item"><span class="icon"><i class="fa-solid fa-share-alt"></i></span></div>
+                        <div class="action-item"><span class="icon"><i class="fa-regular fa-bookmark"></i></span></div>
+                    </div>
+                </div>
+
+                <!-- Post 3 -->
+                <div class="post-card">
+                    <div class="post-header">
+                        <div class="user-avatar">
+                            <img src="{% static 'img/gabriela.jpg' %}" alt="Avatar Mangá">
+                        </div>
+                        <span class="username">Gaby | Gabriela_Sena</span>
+                    </div>
+
+                    <p class="post-description">
+                        Dia de cinema, indo assitir COMO TREINAR O SEU DRAGÃO LIVE ACTION                    </p>
+
+                    <div class="post-image-container">
+                        <img src="{% static 'img/gaby.jpg' %}" alt="Capa Frieren" class="post-image">
+                    </div>
+
+                    <div class="post-actions">
+                        <div class="action-item"><span class="icon"><i class="fa-regular fa-heart"></i></span> 80</div>
+                        <div class="action-item"><span class="icon"><i class="fa-regular fa-comment-dots"></i></span> 50</div>
+                        <div class="action-item"><span class="icon"><i class="fa-solid fa-share-alt"></i></span></div>
+                        <div class="action-item"><span class="icon"><i class="fa-regular fa-bookmark"></i></span></div>
+                    </div>
+                </div>
+    
+
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <nav class="bottom-nav">
+        <div class="nav-item"><i class="fa-solid fa-file-invoice"></i></div>
+        <div class="nav-item"><i class="fa-regular fa-comment-dots"></i></div>
+        <div class="nav-item"><i class="fa-regular fa-bell"></i></div>
+        <div class="nav-item"><i class="fa-regular fa-user"></i></div>
+    </nav>
+
+    <!-- Link para o JS separado -->
+    <script src="{% static 'js/peerfil.js' %}"></script>
+</body>
+</html>

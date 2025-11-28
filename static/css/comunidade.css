@@ -1,0 +1,362 @@
+/* Definições globais */
+body {
+    background-color: #000000; 
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    
+    position: relative; 
+    min-height: 100vh;
+    overflow-x: hidden; 
+    
+    /* NOVO: Propriedades para garantir que o conteúdo flua corretamente */
+    display: block; 
+}
+
+
+
+/* 1. Cabeçalho */
+.header {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background-color: #000000;
+    color: white;
+    /* NOVO: Garante que o header ocupe toda a largura */
+    width: 100%; 
+    box-sizing: border-box; 
+    
+    /* NOVO: Z-index para ficar acima da sombra do body::after */
+    position: relative;
+    z-index: 100;
+}
+
+.menu-icon {
+    font-size: 15px;
+    margin-right: 15px;
+}
+
+.search-bar {
+    flex-grow: 1;
+    display: flex;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 5px 15px;
+    align-items: center;
+    
+}
+
+.search-input {
+    background: none;
+    border: none;
+    color: white;
+    flex-grow: 1;
+    outline: none;
+    
+}
+
+.search-icon {
+    margin-left: 10px;
+}
+
+.profile-thumb {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-left: 15px;
+    overflow: hidden;
+    border: 1px solid white; /* Borda para simular a imagem de perfil */
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Título */
+.community-title {
+    color: #e91e63; 
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    padding: 0 15px 10px;
+    text-align: left;
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    
+    /* NOVO: Garantir que o título tenha largura total */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* 2. Cartão da Publicação */
+.post-card {
+    background-color: #8F2F5E; /* Cor de fundo do cartão */
+    margin: 0; /* Margem inferior para a barra de navegação */
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid #971144;
+    
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.user-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 10px;
+    border: 2px solid #ffffff;
+}
+
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.username {
+    color: white;
+    font-family: "Jost", sans-serif;
+    font-size: 14px;
+}
+
+.post-description {
+    color: #ffffff;
+    font-size: 14px;
+    margin-bottom: 10px;
+    /* MUDANÇA 2: Mostrar o texto, e limitar quantas linhas */
+    display: block; 
+    
+    /* Adicionando limite de linhas para evitar que o texto seja muito longo no grid */
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden; /* Esconde o texto que ultrapassar */
+    text-overflow: ellipsis; /* Adiciona "..." */
+}
+
+.post-image-container {
+    width: 100%;
+    /* Ajuste a altura para dar espaço ao texto */
+    height: 500px; /* Um pouco menor para caber o texto */
+    overflow: hidden;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+.post-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 5px;
+    font-size: 14px;
+    color: #cccccc;
+}
+
+.action-item {
+    display: flex;
+    align-items: center;
+    margin-right: 5px;
+    font-size: 16px;
+}
+
+.icon {
+    margin-right: 5px;
+    font-size: 16px;
+}
+
+.count {
+    font-size: 14px;
+}
+
+.action-item:last-child {
+    margin-left: auto; /* Empurra o último ícone para a direita */
+    margin-right: 0;
+}
+
+/* 3. Navegação Inferior */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background: rgba(72, 11, 36, 0.95);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 3000;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.nav-item {
+    color: #df1e75;
+    font-size: 24px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.nav-item:hover { transform: scale(1.1); }
+
+
+.active-nav {
+    opacity: 1;
+    color: #ca4670; /* Ícone ativo na cor de destaque */
+}
+.nav-item i {
+    color: inherit; /* Garante que a tag <i> herde a cor do .nav-item */
+}
+
+.posts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 15px; 
+    padding: 0 10px;
+    margin-bottom: 70px;
+    
+    /* ATENÇÃO: max-width é o problema */
+    /* Você estava limitando a grade para 90% e centralizando, mas isso agora está limitando a área visível. */
+    
+    /* Remova as linhas que centralizavam e limitavam a largura estaticamente, vamos usar largura total */
+    max-width: 95%; 
+    margin-left: auto;
+    margin-right: auto;
+    /* margin-left: auto; */
+    /* margin-right: auto; */
+    
+    box-sizing: border-box;
+}
+/* menu lateral*/
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    /* COMEÇA ESCONDIDO: Move para fora da tela */
+    transform: translateX(-100%); 
+    transition: transform 0.3s ease-in-out; /* Adiciona animação suave */
+    
+    width: 75%; /* Ocupa 75% da largura da tela (pode ajustar) */
+    max-width: 300px; /* Limita a largura em telas maiores */
+    height: 100vh; /* Altura total da tela */
+    z-index: 1000; /* Garante que fique acima de todos os elementos */
+    
+    background-color: #8F2F5E; /* Cor de fundo principal do menu (do seu print) */
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5);
+    padding: 10px 0 60px 0; /* Espaçamento interno */
+    color: white;
+    overflow-y: auto; /* Permite rolar se houver muitas comunidades */
+}
+
+/* Classe para mostrar o menu (usada com JavaScript) */
+.sidebar.open {
+    transform: translateX(0);
+}
+
+.sidebar-title {
+    color: #fff4f4;
+    font-size: 14px;
+    font-weight: normal;
+    padding: 0 15px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.sidebar-logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    padding: 0 15px 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Linha divisória */
+    margin-bottom: 15px;
+}
+
+.sidebar-section-title {
+    color: #fff;
+    font-size: 12px;
+    text-transform: uppercase;
+    padding: 0 15px;
+    margin-bottom: 10px;
+}
+
+.sidebar-community-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.sidebar-community-item:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.community-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 10px;
+    object-fit: cover;
+}
+
+.community-name {
+    font-size: 14px;
+    color: white;
+}
+
+.sidebar-icon {
+    font-size: 18px;
+    margin-right: 10px;
+    width: 30px; /* Alinha o ícone com o espaço do avatar */
+    text-align: center;
+    color: #fff;
+}
+
+.create-community .sidebar-icon {
+    color: #e91e63; /* Ícone de criar em cor de destaque */
+}
+
+.active-community {
+    /* Destaca a comunidade ativa, se necessário */
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+.sidebar-footer-item {
+    margin-top: 20px;
+    width: 100%;
+    padding: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: #7d264e; /* Fundo levemente diferente para o rodapé */
+    box-sizing: border-box;
+}
+.menu-icon i {
+    color: white; /* Cor branca para as barras */
+    font-size: 30px;
+}
+
+
+/* 2. Estilo quando o sidebar está aberto */
+body.sidebar-open .container {
+    /* 1. Desloca o conteúdo usando 'left' */
+    left: 75%; 
+    
+    /* 2. Reduz a largura do container */
+    width: calc(100% - 75%); 
+    
+    /* Garante que o conteúdo não role para os lados no mobile */
+    min-height: 100vh;
+    overflow-y: auto; /* Permite rolar para baixo */
+}

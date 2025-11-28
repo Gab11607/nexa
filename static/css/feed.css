@@ -1,0 +1,232 @@
+/* --- Reset e Fontes --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    /* Paleta de cores baseada na imagem */
+    --bg-color: #830b47; /* Cor de fundo vinho/roxo */
+    --header-gradient-start: #7d465f;
+    --header-gradient-end: #da7ea7;
+    --card-bg: #e7d3dfe6; /* Vidro/Branco translúcido */
+    --text-color: #881560;
+    --text-secondary: #666;
+    --accent-pink: #d66d98;
+    --nav-bg: rgba(230, 181, 201, 0.95);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    padding-bottom: 80px; /* Espaço para o menu inferior */
+}
+
+/* --- Header --- */
+.header {
+    background: linear-gradient(to bottom, var(--header-gradient-start), var(--bg-color));
+    padding: 0px 30px 30px 20px; /* Padding extra em baixo para o avatar sobrepor */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    position: relative;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.logo img {
+    width: 40px;      /* tamanho da logo */
+    height: 40px;     /* deixa ela quadrada */
+    border-radius: 50%; /* se quiser redonda – opcional */
+    object-fit: cover; /* imagem perfeita sem distorcer */
+}
+
+
+.header-icons {
+    display: flex;
+    gap: 15px;
+}
+
+/* --- Perfil do Usuário --- */
+.profile-section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    margin-top: -40px; /* Faz o avatar subir no header */
+    margin-bottom: 20px;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid var(--bg-color); /* Borda da cor do fundo para separar */
+    object-fit: cover;
+    background-color: #ccc;
+    z-index: 10;
+    border: 2px solid #ffffff
+}
+
+.username {
+    margin-left: 15px;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 10px; /* Ajuste visual */
+}
+
+/* --- MASONRY GRID (O Segredo das 3 Colunas) --- */
+.feed-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    
+    /* Esta propriedade cria as colunas estilo Pinterest */
+    column-count: 3; 
+    column-gap: 20px;
+}
+
+/* Responsividade das colunas */
+@media (max-width: 900px) {
+    .feed-container { column-count: 2; }
+}
+@media (max-width: 600px) {
+    .feed-container { column-count: 1; }
+    .header { padding-bottom: 50px; }
+    .username { font-size: 1.2rem; }
+}
+
+/* --- Cards --- */
+.card {
+    background-color: var(--card-bg);
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 20px; /* Espaço vertical entre os cards */
+    
+    /* Impede que o card seja quebrado entre duas colunas */
+    break-inside: avoid; 
+    page-break-inside: avoid;
+    
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.2s;
+    border: 2px solid #ffffff
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.card-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #ddd;
+    object-fit: cover;
+    border: 2px solid #ffffff
+}
+
+.card-username {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #222;
+}
+
+.card-content p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.card-image {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Sub-comentário (Ex: Card do meio na imagem) */
+.sub-comment {
+    background-color: rgba(0,0,0,0.05);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+    font-size: 0.85rem;
+}
+
+/* --- Ações do Card (Like, Comment, etc) --- */
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white; /* Ícones brancos como na imagem */
+    margin-top: 5px;
+    padding-top: 10px;
+}
+
+.action-left {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.action-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.8rem;
+    color: #555; /* Cinza escuro para contraste no card claro */
+    cursor: pointer;
+}
+
+.action-item:hover { color: var(--accent-pink); }
+
+/* --- Navbar Inferior Fixa --- */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background: var(--nav-bg);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 3000;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.nav-item {
+    color: #5f2a42;
+    font-size: 24px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.nav-item:hover { transform: scale(1.1); }
+

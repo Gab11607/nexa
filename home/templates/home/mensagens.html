@@ -1,0 +1,98 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mensagens</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="{% static 'css/mensagens.css' %}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+   
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+</head>
+<body>
+
+<div class="phone-screen">
+
+<div class="main-content">
+<header class="app-header">
+<div class="header-top">
+
+<img src="{% static 'img/gabriela.jpg' %}" alt="Perfil" class="my-avatar">
+
+<h3>Gabriela_Sena</h3>
+
+<a href="{% url 'pesquisa' %}" style="color: white;">
+<i class="ph ph-magnifying-glass icon-search"></i>
+</a>
+
+</div>
+
+<div class="tabs">
+<span class="tab active">Mensagens</span>
+<span class="tab">Pedidos</span>
+</div>
+
+</header>
+
+<div class="chat-list">
+
+<div class="chat-item">
+<img src="{% static 'img/gato ana.jpg' %}" class="avatar">
+<div class="info">
+<h4>Gatinhos fofinhos | Grupo</h4>
+<p>Lindos demais !!</p>
+</div>
+</div>
+
+<div class="chat-item">
+<img src="{% static 'img/catarina perfil.jpg' %}" class="avatar">
+<div class="info">
+<h4>Catarina Henriger</h4>
+<p>Amei o perfil !!!!</p>
+</div>
+</div>
+
+<div class="chat-item">
+<img src="{% static 'img/ana perfil.jpg' %}" class="avatar">
+<div class="info">
+<h4>Ana Luiza</h4>
+<p>Amei o seu gatinho!</p>
+</div>
+</div>
+
+<div class="chat-item">
+<img src="{% static 'img/fitness.jpg' %}" class="avatar">
+<div class="info">
+<h4>Fitness | Grupo</h4>
+<p class="midia"><i class="ph ph-camera"></i> FOTO</p>
+</div>
+</div>
+
+<div class="chat-item">
+<img src="{% static 'img/Ranma.jpg' %}" class="avatar">
+<div class="info">
+<h4>Animes | Grupo</h4>
+<p class="midia"><i class="ph ph-video-camera"></i> VÍDEO</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<nav class="bottom-nav">
+<div class="nav-item"><i class="fa-solid fa-file-invoice"></i></div>
+<div class="nav-item"><i class="fa-regular fa-comment-dots"></i></div>
+<div class="nav-item"><i class="fa-regular fa-bell"></i></div>
+<div class="nav-item"><i class="fa-regular fa-user"></i></div>
+</nav>
+
+</div>
+
+</body>
+</html>

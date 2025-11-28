@@ -1,0 +1,208 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexa - Gabriela Sena</title>
+    
+    <link rel="stylesheet" href="{% static 'css/feed.css' %}?v=3" />
+
+
+    <!-- Fontes e Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    
+    <!-- Importando ícones (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Header Superior -->
+    <header class="header">
+        <div class="logo">
+            <img src="{% static 'img/nexa.jpg' %}" alt="Logo Nexa">
+        </div>
+        <div class="header-icons">
+            <i data-lucide="send" color="white" size="24"></i>
+            <i data-lucide="search" color="white" size="24"></i>
+        </div>
+    </header>
+
+
+    <!-- Área de Perfil -->
+    <div class="profile-section">
+        <img src="{% static 'img/gabriela.jpg' %}" alt="Profile" class="avatar">
+        <h1 class="username">Gabriela_Sena</h1>
+    </div>
+
+
+    
+    <!-- Grid Principal (Masonry) -->
+    <main class="feed-container">
+        
+        <!-- COLUNA 1 - Exemplo de Card -->
+        <article class="card">
+            <div class="card-header">
+                <img src="{% static 'img/vila.jpg' %}" class="card-avatar">
+                <span class="card-username">Mangás_Manhwa</span>
+            </div>
+            <div class="card-content">
+                <p>Esse é um manhwa sobre Juvelian, que ao lembrar de sua vida passada como vilã, tenta mudar seu destino propondo um casamento por contrato.</p>
+                <img src="{% static 'img/pai.jpg' %}" alt="Manhwa Cover" class="card-image">
+            </div>
+            <div class="card-actions">
+                <div class="action-left">
+                    <div class="action-item"><i data-lucide="heart" size="18"></i> 80</div>
+                    <div class="action-item"><i data-lucide="message-circle" size="18"></i> 50</div>
+                    <div class="action-item"><i data-lucide="share-2" size="18"></i></div>
+                </div>
+                <div class="action-item"><i data-lucide="bookmark" size="18"></i></div>
+            </div>
+        </article>
+
+        <!-- COLUNA 2 - Card de Texto -->
+        <article class="card">
+            <div class="card-header">
+                <img src="{% static 'img/catarina perfil.jpg' %}" class="card-avatar">
+                <span class="card-username">Skin_Care</span>
+            </div>
+            <div class="card-content">
+                <p>A força que você procura já vive dentro de você!
+                A cada desafio, você prova que é capaz de se superar.</p>
+            </div>
+            <div class="card-actions">
+                <div class="action-left">
+                    <div class="action-item"><i data-lucide="heart" size="18"></i> 20</div>
+                    <div class="action-item"><i data-lucide="message-circle" size="18"></i> 15</div>
+                    <div class="action-item"><i data-lucide="share-2" size="18"></i></div>
+                </div>
+                <div class="action-item"><i data-lucide="bookmark" size="18"></i></div>
+            </div>
+            <div style="margin-top: 15px;" class="sub-comment">
+                <img src="{% static 'img/gabriela.jpg' %}" style="width:25px; height:25px; border-radius:50%;">
+                <div>
+                    <strong>Gaby | Gabriela_Sena</strong>
+                    <div style="font-size: 0.8em; opacity: 0.8;">Realmente, aquilo que tanto procuramos está dentro de nós </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- COLUNA 3 - Card Anime -->
+        <article class="card">
+            <div class="card-header">
+                <img src="{% static 'img/Ranma.jpg' %}" class="card-avatar">
+                <span class="card-username">Animes</span>
+            </div>
+            <div class="card-content">
+                <p>A recomendação de hoje é o anime BLEACH, ele conta a história de Ichigo Kurosaki e as suas aventuras pela Soul Society.</p>
+                <img src="{% static 'img/bleach.jpg' %}" alt="Bleach" class="card-image" style="height: 300px; object-fit: cover;">
+            </div>
+            <div class="card-actions">
+                <div class="action-left">
+                    <div class="action-item"><i data-lucide="heart" size="18"></i> 1K</div>
+                    <div class="action-item"><i data-lucide="message-circle" size="18"></i> 500</div>
+                    <div class="action-item"><i data-lucide="share-2" size="18"></i></div>
+                </div>
+                <div class="action-item"><i data-lucide="bookmark" size="18"></i></div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-header">
+                <img src="{% static 'img/vila.jpg' %}" class="card-avatar">
+                <span class="card-username">Mangás_Manhwa</span>
+            </div>
+            <div class="card-content">
+                <p>Essa é uma obra emocionante sobre tempo, memórias e novas jornadas. Se você gosta de fantasia com coração, Frieren é leitura obrigatória!</p>
+            </div>
+            <div class="card-actions">
+                <div class="action-left">
+                    <div class="action-item"><i data-lucide="heart" size="18"></i> 45</div>
+                </div>
+                <div class="action-item"><i data-lucide="bookmark" size="18"></i></div>
+            </div>
+        </article>
+
+       <article class="card">
+            <div class="card-header">
+                <img src="{% static 'img/ana perfil.jpg' %}" class="card-avatar">
+                <span class="card-username">Ana_Luiza</span>
+            </div>
+            <div class="card-content">
+                <p>Meu gatinho lindoo!!</p>
+                <img src="{% static 'img/gato ana.jpg' %}" alt="Bleach" class="card-image" style="height: 300px; object-fit: cover;">
+            </div>
+            <div class="card-actions">
+                <div class="action-left">
+                    <div class="action-item"><i data-lucide="heart" size="18"></i> 1K</div>
+                    <div class="action-item"><i data-lucide="message-circle" size="18"></i> 500</div>
+                    <div class="action-item"><i data-lucide="share-2" size="18"></i></div>
+                </div>
+                <div class="action-item"><i data-lucide="bookmark" size="18"></i></div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-header">
+                <img src="{% static 'img/catarina perfil.jpg' %}" class="card-avatar">
+                <span class="card-username">Catarina_Henriger</span>
+            </div>
+            <div class="card-content">
+                <p>Um dia muito relaxante, em contanto com aquilo que tanto me traz paz </p>
+                <img src="{% static 'img/cat cah.jpg' %}" alt="Manhwa Cover" class="card-image">
+            </div>
+            <div class="card-actions">
+                <div class="action-left">
+                    <div class="action-item"><i data-lucide="heart" size="18"></i> 80</div>
+                    <div class="action-item"><i data-lucide="message-circle" size="18"></i> 50</div>
+                    <div class="action-item"><i data-lucide="share-2" size="18"></i></div>
+                </div>
+                <div class="action-item"><i data-lucide="bookmark" size="18"></i></div>
+            </div>
+        </article>
+        <!-- COLUNA 2 - Card de Texto -->
+        <article class="card">
+            <div class="card-header">
+                <img src="{% static 'img/skin care.jpg' %}" class="card-avatar">
+                <span class="card-username">Skin_Care</span>
+            </div>
+            <div class="card-content">
+                <p>Se você quer começar uma rotina de skin care, mas não começou, porque acha que tem que comprar vários produtos, você está enganado. O básico funciona: um bom hidratante, protetor solar e gel de limpeza já fazem muita diferença!</p>
+            </div>
+            <div class="card-actions">
+                <div class="action-left">
+                    <div class="action-item"><i data-lucide="heart" size="18"></i> 20</div>
+                    <div class="action-item"><i data-lucide="message-circle" size="18"></i> 15</div>
+                    <div class="action-item"><i data-lucide="share-2" size="18"></i></div>
+                </div>
+                <div class="action-item"><i data-lucide="bookmark" size="18"></i></div>
+            </div>
+            <div style="margin-top: 15px;" class="sub-comment">
+                <img src="{% static 'img/demon.jpg' %}" style="width:25px; height:25px; border-radius:50%;">
+                <div>
+                    <strong>Gaby | Gabriela_Sena</strong>
+                    <div style="font-size: 0.8em; opacity: 0.8;">Exatamente, o básico funciona muito bem...</div>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- Menu Inferior -->
+    <nav class="bottom-nav">
+        <div class="nav-item"><i class="fa-solid fa-file-invoice"></i></div>
+        <div class="nav-item"><i class="fa-regular fa-comment-dots"></i></div>
+        <div class="nav-item"><i class="fa-regular fa-bell"></i></div>
+        <div class="nav-item"><i class="fa-regular fa-user"></i></div>
+    </nav>
+
+    <script>
+        // Inicializa os ícones
+        lucide.createIcons();
+    </script>
+</body>
+</html>

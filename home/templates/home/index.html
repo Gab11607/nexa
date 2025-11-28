@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXA - Bem-vindo</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}?" />
+</head>
+<body>
+  <div class="container">
+    <div class="welcome-box">
+      <h2>Seja bem-vindo ao <span>NEXA</span></h2>
+      <p class="subtitle">O espaço seguro para se conectar sem toxicidade</p>
+
+      <a href="{% url 'cadastro' %}" class="btn">Vamos começar</a>
+
+      <p class="small-text">Já possui cadastro? <a href="{% url 'login' %}" class="link">Login</a></p>
+    </div>
+  </div>
+</body>
+</html>

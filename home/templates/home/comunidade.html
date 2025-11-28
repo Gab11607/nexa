@@ -1,0 +1,256 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunidade</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'css/comunidade.css' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+   
+</head>
+    
+<body>
+    <aside class="sidebar" id="sidebar">
+        <h2 class="sidebar-title">Menu lateral</h2> 
+        
+        <div class="sidebar-logo">
+            <p>NEXA</p> 
+            </div>
+
+        <h3 class="sidebar-section-title">SUAS COMUNIDADES</h3>
+        
+        <div class="sidebar-community-item create-community">
+            <span class="sidebar-icon"><i class="fa-solid fa-plus"></i></span>
+            <span class="community-name">Criar comunidade</span>
+        </div>
+
+        <div class="sidebar-community-item active-community">
+            <img src="{% static 'img/vila.jpg' %}" alt="Avatar" class="community-avatar">
+            <span class="community-name">Mangás_Manhwa</span>
+        </div>
+        <div class="sidebar-community-item">
+            <img src="{% static 'img/skin care.jpg' %}" alt="Avatar" class="community-avatar">
+            <span class="community-name">Skin_care</span>
+        </div>
+        <div class="sidebar-community-item">
+            <img src="{% static 'img/motoweek.jpg' %}" alt="Avatar" class="community-avatar">
+            <span class="community-name">MotoWeek</span>
+        </div>
+        <div class="sidebar-community-item">
+            <img src="{% static 'img/fitness.jpg' %}" alt="Avatar" class="community-avatar">
+            <span class="community-name">Fitness</span>
+        </div>
+        <div class="sidebar-community-item">
+            <img src="{% static 'img/por sol.jpg' %}" alt="Avatar" class="community-avatar">
+            <span class="community-name">Por_do_sol</span>
+        </div>
+        <div class="sidebar-community-item">
+            <img src="{% static 'img/animal selvagem.jpg' %}" alt="Avatar" class="community-avatar">
+            <span class="community-name">Animal_selvagem</span>
+        </div>
+        <div class="sidebar-community-item">
+            <img src="{% static 'img/Ranma.jpg' %}" alt="Avatar" class="community-avatar">
+            <span class="community-name">Animes</span>
+        </div>
+        
+        <div class="sidebar-community-item sidebar-footer-item">
+            <span class="sidebar-icon"><i class="fa-solid fa-droplet"></i></span>
+            <span class="community-name">Design</span>
+        </div>
+    </aside>
+    
+
+    
+        <header class="header">
+            <div class="menu-icon">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <div class="search-bar">
+                <input type="text" class="search-input" placeholder="Pesquisar...">
+                 <i class="fas fa-search search-icon"></i>
+            </div>
+            <div class="profile-thumb">
+                <img src="{% static 'img/gabriela.jpg' %}" alt="Perfil" class="profile-img">
+            </div>
+        </header>
+
+        <h1 class="community-title">COMUNIDADE</h1>
+        
+        <section class="posts-grid">
+            
+            <main class="post-card">
+                <div class="post-header">
+                    <div class="user-avatar">
+                        <img src="{% static 'img/vila.jpg' %}" alt="Avatar Mangá" class="avatar-img">
+                    </div>
+                    <span class="username">Mangás_Manhwa</span>
+                </div>
+
+                <p class="post-description">
+                    Essa é uma obra emocionante sobre tempo, memórias e novas jornadas. Se você gosta de fantasia com coração, Frieren e a Jornada para o Além é leitura obrigatória!
+                </p>
+
+                <div class="post-image-container">
+                    <img src="{% static 'img/frieren2.jpg' %}" alt="Capa Frieren e a Jornada para o Além" class="post-image">
+                </div>
+
+                <div class="post-actions">
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-heart"></i></span> 
+                        <span class="count">80</span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-comment-dots"></i></span>
+                        <span class="count">50</span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-share-alt"></i></span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-bookmark"></i></span>
+                    </div>
+                </div>
+            </main> <main class="post-card">
+                <div class="post-header">
+                    <div class="user-avatar">
+                        <img src="{% static 'img/Ranma.jpg' %}" alt="Avatar Mangá" class="avatar-img">
+                    </div>
+                    <span class="username">Anime</span>
+                </div>
+
+                <p class="post-description">
+                    Essa é uma obra para te emocionar do começo ao fim, com varias reviravoltas e supresas, uma obra repleta de lutas e aventuras, essa é a nossa recomedação de hoje!
+                </p>
+
+                <div class="post-image-container">
+                    <img src="{% static 'img/demon.jpg' %}" alt="Capa Frieren e a Jornada para o Além" class="post-image">
+                </div>
+
+                <div class="post-actions">
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-heart"></i></span> 
+                        <span class="count">80</span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-comment-dots"></i></span>
+                        <span class="count">50</span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-share-alt"></i></span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-bookmark"></i></span>
+                    </div>
+                </div>
+            </main> <main class="post-card">
+                <div class="post-header">
+                    <div class="user-avatar">
+                        <img src="{% static 'img/Ranma.jpg' %}" alt="Avatar Mangá" class="avatar-img">
+                    </div>
+                    <span class="username">Animes</span>
+                </div>
+
+                <p class="post-description">
+                    A recomendação de hoje é o anime BLEACH, ele conta a histori de Ichigo Kurosaki e as suas aventuras pela soul city
+                </p>
+
+                <div class="post-image-container">
+                    <img src="{% static 'img/bleach.jpg' %}" alt="Capa Frieren e a Jornada para o Além" class="post-image">
+                </div>
+
+                <div class="post-actions">
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-heart"></i></span> 
+                        <span class="count">80</span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-comment-dots"></i></span>
+                        <span class="count">50</span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-share-alt"></i></span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-bookmark"></i></span>
+                    </div>
+                </div>
+            </main> <main class="post-card">
+                <div class="post-header">
+                    <div class="user-avatar">
+                        <img src="{% static 'img/vila.jpg' %}" alt="Avatar Mangá" class="avatar-img">
+                    </div>
+                    <span class="username">Mangás_Manhwa</span>
+                </div>
+
+                <p class="post-description">
+                    Esse um manhwa sobre Juvelian, que ao lembrar de sua vida passada como vilã, tenta mudar seu destino propondo um casamento por contrato — Ler Mais...
+                </p>
+
+                <div class="post-image-container">
+                    <img src="{% static 'img/pai.jpg' %}" alt="Capa Frieren e a Jornada para o Além" class="post-image">
+                </div>
+
+                <div class="post-actions">
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-heart"></i></span> 
+                        <span class="count">80</span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-comment-dots"></i></span>
+                        <span class="count">50</span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-share-alt"></i></span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-bookmark"></i></span>
+                    </div>
+                </div>
+            </main> <main class="post-card">
+                <div class="post-header">
+                    <div class="user-avatar">
+                        <img src="{% static 'img/skin care.jpg' %}" alt="Avatar Mangá" class="avatar-img">
+                    </div>
+                    <span class="username">Skin_care</span>
+                </div>
+
+                <p class="post-description">
+                    Se você quer começar uma rotina de skin care, mas não começou, porque acha que tem que compra varios produtos, você está enganado, o básico funciona, um bom hidratante, protetor solar e gel de limpeza já fazem muita diferenças
+                </p>
+
+                <div class="post-actions">
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-heart"></i></span> 
+                        <span class="count">80</span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-comment-dots"></i></span>
+                        <span class="count">50</span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-share-alt"></i></span>
+                    </div>
+                    <div class="action-item">
+                        <span class="icon"><i class="fa-solid fa-bookmark"></i></span>
+                    </div>
+                </div>
+
+
+            </main> 
+        </section>
+         <nav class="bottom-nav">
+        <div class="nav-item"><i class="fa-solid fa-file-invoice"></i></div>
+        <div class="nav-item"><i class="fa-regular fa-comment-dots"></i></div>
+        <div class="nav-item"><i class="fa-regular fa-bell"></i></div>
+        <div class="nav-item"><i class="fa-regular fa-user"></i></div>
+    </nav>
+
+    </div>
+     <script src="{% static 'js/menu.js' %}"></script>
+</body>
+</html>
